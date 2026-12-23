@@ -1,3 +1,9 @@
+# !!! OWNER OVERRIDES (highest priority; they override the scheduled-task prompt wherever they differ) !!!
+1. QUEUE FIRST: read gdk_tv/cook/queue.json. If it has an item with status "ready", do NOT make a new video: publish the first ready item (reel at its slot 13:00/20:00 Tehran, using its exact caption; the video = its parts in gdk_tv/preview/ concatenated in order), then the SAME video as a story immediately after the reel. Afterwards set its status to "published" (rewrite queue.json with the file sha) and append the dish to used_dishes.txt. Today (2026-12-24) the order is: 13:00 نان بربری, 20:00 ساندویچ فلافل; later days continue with newly created dishes.
+2. DISH CHOICE = RANDOM AND VARIED. Mix unpredictably: Iranian dishes, fast food (e.g. fried chicken), Western/European dishes, Asian/other international dishes, quick foods, finger foods. NEVER the same category/cuisine twice in a row, and never several Iranian dishes back to back (at most 1 Iranian in every 3 posts). Ignore any "Iranian first" ordering. Make it attractive and diverse.
+3. FLAG: the LAST line of every caption is `@gdk_tv` followed by the flag emoji of the dish's country of origin, e.g. `@gdk_tv 🇮🇷` (Iran), 🇮🇹 Italy, 🇺🇸 USA, 🇹🇷 Turkey, 🇫🇷 France, 🇯🇵 Japan, 🇲🇽 Mexico, etc. Also add a Persian hashtag for the cuisine.
+4. Footage need not show the exact step (mood footage is fine); the recipe is told by the on-screen text.
+
 # GDK TV cooking reels pipeline (gdk_tv)
 Page: Instagram gdk_tv (Composio account "instagram_starty-toy"). Cooking tutorial reels only (never news). 2 reels/day (13:00 and 20:00 Tehran), each followed at once by the SAME reel as a story.
 Food order: Iranian first, then quick foods, fast food, finger food. Track used dishes in gdk_tv/cook/used_dishes.txt (append after publishing).
