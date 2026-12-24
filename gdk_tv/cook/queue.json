@@ -4,7 +4,7 @@
   {
    "dish": "نان بربری",
    "slot": "13:00",
-   "status": "ready",
+   "status": "published",
    "parts": [
     "v7_part0",
     "v7_part1",
