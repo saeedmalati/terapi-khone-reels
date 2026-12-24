@@ -20,7 +20,7 @@
   {
    "dish": "ساندویچ فلافل",
    "slot": "20:00",
-   "status": "ready",
+   "status": "published",
    "parts": [
     "f1_part0",
     "f1_part1",
